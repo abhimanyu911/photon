@@ -22,7 +22,7 @@ Two properties of this integral dictate what the inputs of a network ought to be
 
 1. **The medium is time invariant**, such that every output frequency is a sum of input
    frequencies. Expressing each wave as an envelope $a_j$ on a carrier $\bar\omega_j$ and
-   grouping terms by the net count $n_j$ (number of $a_j$ minus number of $a_j^{*}$) yields,
+   grouping terms by the net count $n_j$ (number of $a_j$ minus number of $a_j^{\ast}$) yields,
    exactly,
 
 ```math
@@ -35,8 +35,8 @@ P^{(N)}(t) = \sum_{n} P_n(t)\, e^{\,i (n_1 \bar\omega_1 + n_2 \bar\omega_2) t},
 
 2. **Far from resonance the response is instantaneous**, such that the source of each
    generated wave is a pointwise monomial of the envelopes, $P_n(t) \approx \varepsilon_0\,
-   \chi_n\, a_1^{n_1}(t)\, a_2^{n_2}(t)$ with $a^{-1} \equiv a^{*}$ (for example $a_1 a_2$ for
-   SFG and $a_p^2 a_s^{*}$ for FWM).
+   \chi_n\, a_1^{n_1}(t)\, a_2^{n_2}(t)$ with $a^{-1} \equiv a^{\ast}$ (for example $a_1 a_2$ for
+   SFG and $a_p^2 a_s^{\ast}$ for FWM).
 
 These two properties inform the representation:
 
@@ -127,14 +127,6 @@ The baseline rows (LSTM, FusionNet, earlier specialists) are read from saved res
 in `$PHOTON_BASE_DIR/v8264_varied_params`, `chi3_fusionnet_cep` and `chiN_balance`. As those
 folders are not part of this repository, the experiment in their absence still trains and
 evaluates the PHOTON models while omitting the baseline comparisons.
-
-## Provenance
-
-This code was developed as a single Colab notebook cell, which is partitioned here at its
-section boundaries. The imports between modules were generated and verified through static
-analysis, ensuring that no name is undefined and that no module reads a name defined later.
-The partitioned version has not been re-run end to end, and the numbers above originate
-from the notebook runs.
 
 ## Citation
 
